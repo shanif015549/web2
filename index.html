@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday,ALHENA!</title>
+
+  <!-- This script pulls in Tailwind CSS for styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- These are for the animations and photo gallery -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/css/lightgallery.min.css" />
+
+  <!-- Google Fonts for the Anime look -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Link to your new external CSS file -->
+  <link rel="stylesheet" href="style.css">
+  <!-- IMPORTANT: Replace with a real image link after you upload it -->
+  <meta property="og:image" content="https://placehold.co/1200x630/87CEEB/FFFFFF?text=A+Surprise+For+[Name]">
+</head>
+<body>
+<!-- Canvas for the falling cherry blossoms -->
+<canvas id="sakura-canvas"></canvas>
+
+<!-- Section 1: Hero Welcome -->
+<header class="h-screen relative flex items-center justify-center text-white overflow-hidden">
+  <video autoplay loop muted playsinline class="absolute top-0 left-0 w-full h-full object-cover z-[-1]">
+    <source src="img/sa.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+
+  <div class="text-center z-10 p-4" data-aos="fade-in" data-aos-duration="1500">
+    <h1 class="text-5xl md:text-7xl font-anime drop-shadow-lg">Happy Birthday, ALHENA!</h1>
+    <p class="mt-4 text-xl font-semibold">Celebrating a wonderful journey of love, laughter, and countless beautiful memories.</p>
+  </div>
+</header>
+
+<!-- Main Content -->
+<main class="container mx-auto p-6 md:p-12">
+
+  <!-- Section 2: A Letter For You -->
+  <section class="my-16 md:my-24 max-w-3xl mx-auto text-center" data-aos="fade-up">
+    <h2 class="text-4xl md:text-5xl font-anime text-sakura mb-8 drop-shadow-sm">A Special Message For You</h2>
+    <div class="text-left text-lg leading-relaxed space-y-4 bg-white p-8 rounded-lg shadow-lg">
+      <!-- TODO: Write your personal letter here -->
+      <p>Hey ALHENA,</p>
+      <p>Wish you a very Happy Birthday ALHENA! May god fulfil all your wishes, you have an endless supply of happy days and your dreams turns into reality, A life surrounded with pets and life that will become a manga </p>
+      <p>Thankyou for always being so kind and reason behind everyone smile, Always connected to your roots , A true friend to everyone, You always be yourself and that's your vibe We all are very lucky, we are not in city of gems still we found a real gem.</p>
+      <p class="text-right mt-8">
+        Regards<br>
+      </p>
+    </div>
+  </section>
+
+  <!-- Section 3: The Timeline -->
+  <section class="my-16 md:my-24">
+    <h2 class="text-4xl md:text-5xl font-anime text-center mb-12" data-aos="fade-up">Past Birthday Memories 🎂</h2>
+    <div class="space-y-16">
+      <!-- Timeline Item 1 -->
+      <div class="flex flex-col md:flex-row items-center gap-8" data-aos="fade-right">
+        <!-- TODO: Replace with your photo -->
+        <img src="img/jammu.png" alt="Add photo 1" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
+        <div class="text-center md:text-left">
+          <!-- TODO: Customize the date and story -->
+          <h3 class="text-2xl font-anime text-sakura">💖 Our Celebrations</h3>
+          <p class="mt-2 text-lg">It feels like just yesterday…
+a tiny smile, a little cake, and a world full of innocence.
+That moment may have passed, but the happiness it brought still lives on.
+From that day to today, you’ve only grown more beautiful, more kind, and more special.</p>
+            <br>
+        </div>
+      </div>
+      <!-- Timeline Item 2 -->
+      <div class="flex flex-col md:flex-row-reverse items-center gap-8" data-aos="fade-left">
+        <!-- TODO: Replace with your photo -->
+        <img src="img/food.png" alt="Add photo 2" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
+        <div class="text-center md:text-right">
+          <!-- TODO: Customize the date and story -->
+          <h3 class="text-2xl font-anime text-sakura">🌸 Where It All Began</h3>
+          <p class="mt-2 text-lg">Our story began with little moments like this…
+a small celebration, big dreams, and endless smiles.
+Time has passed, but the magic of those days still shines just as bright. ✨</p>
+         <br>
+        </div>
+      </div>
+      <!-- Timeline Item 3 (NEW) -->
+      <div class="flex flex-col md:flex-row items-center gap-8" data-aos="fade-right">
+        <img src="img/mumbai.png" alt="Add photo 3" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
+        <div class="text-center md:text-left">
+          <h3 class="text-2xl font-anime text-sakura">🎂 The Beginning of Many Birthdays,</h3>
+          <p class="mt-2 text-lg">One of the earliest celebrations…
+where everything was simple, pure, and full of joy.
+Every year since then has added more memories, more laughter, and more reasons to celebrate you.</p>
+         <br>
+        </div>
+      </div>
+      <!-- Timeline Item 4 (NEW) -->
+      <div class="flex flex-col md:flex-row-reverse items-center gap-8" data-aos="fade-left">
+        <img src="img/imagica.png" alt="Add photo4" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
+        <div class="text-center md:text-right">
+          <h3 class="text-2xl font-anime text-sakura">😄 The Cutest Start Ever</h3>
+          <p class="mt-2 text-lg">Look at this little superstar! 🎉
+Tiny hands, big cake, and an even bigger smile.
+Who knew this adorable moment would be the start of so many amazing birthdays to come?</p>
+            <br>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="my-16 md:my-24 overflow-hidden">
+  <h2 class="text-4xl md:text-5xl font-anime text-center mb-12" data-aos="fade-up">
+    Growing Up, Glowing Up ✨
+  </h2>
+
+  <div class="relative max-w-7xl mx-auto px-4">
+
+    <button id="scroll-left-btn"
+      class="absolute left-0 top-1/2 -translate-y-1/2 z-20 bg-white/80 hover:bg-white rounded-full p-2 shadow-md hidden md:block">
+      ◀
+    </button>
+    <button id="scroll-right-btn"
+      class="absolute right-0 top-1/2 -translate-y-1/2 z-20 bg-white/80 hover:bg-white rounded-full p-2 shadow-md hidden md:block">
+      ▶
+    </button>
+
+    <div id="hall-of-fame-scroller"
+      class="flex overflow-x-auto scroll-smooth snap-x snap-mandatory scrollbar-hide py-4 gap-4 md:gap-8">
+
+      <div class="snap-center flex-shrink-0 w-[80%] sm:w-[45%] md:w-[30%] lg:w-[22%]">
+        <div class="bg-white p-3 md:p-6 rounded-2xl shadow-lg text-center h-full">
+          <video class="w-full aspect-[9/16] object-cover rounded-xl mb-4 bg-gray-100"
+            autoplay muted loop playsinline
+            onclick="openVideo('img/makeup.mp4')">
+            <source src="img/makeup.mp4" type="video/mp4">
+          </video>
+          <h3 class="text-xl md:text-2xl font-anime text-sakura">Makeup</h3>
+        </div>
+      </div>
+
+      <div class="snap-center flex-shrink-0 w-[80%] sm:w-[45%] md:w-[30%] lg:w-[22%]">
+        <div class="bg-white p-3 md:p-6 rounded-2xl shadow-lg text-center h-full">
+          <video class="w-full aspect-[9/16] object-cover rounded-xl mb-4 bg-gray-100"
+            autoplay muted loop playsinline
+            onclick="openVideo('img/karatedance.mp4')">
+            <source src="img/karatedance.mp4" type="video/mp4">
+          </video>
+          <h3 class="text-xl md:text-2xl font-anime text-sakura">Karate Dance</h3>
+        </div>
+      </div>
+
+      <div class="snap-center flex-shrink-0 w-[80%] sm:w-[45%] md:w-[30%] lg:w-[22%]">
+        <div class="bg-white p-3 md:p-6 rounded-2xl shadow-lg text-center h-full">
+          <video class="w-full aspect-[9/16] object-cover rounded-xl mb-4 bg-gray-100"
+            autoplay muted loop playsinline
+            onclick="openVideo('img/cooking.mp4')">
+            <source src="img/cooking.mp4" type="video/mp4">
+          </video>
+          <h3 class="text-xl md:text-2xl font-anime text-sakura">Cooking</h3>
+        </div>
+      </div>
+
+      <div class="snap-center flex-shrink-0 w-[80%] sm:w-[45%] md:w-[30%] lg:w-[22%]">
+        <div class="bg-white p-3 md:p-6 rounded-2xl shadow-lg text-center h-full">
+          <video class="w-full aspect-[9/16] object-cover rounded-xl mb-4 bg-gray-100"
+            autoplay muted loop playsinline
+            onclick="openVideo('img/learning.mp4')">
+            <source src="img/learning.mp4" type="video/mp4">
+          </video>
+          <h3 class="text-xl md:text-2xl font-anime text-sakura">Learning</h3>
+        </div>
+      </div>
+
+      <div class="snap-center flex-shrink-0 w-[80%] sm:w-[45%] md:w-[30%] lg:w-[22%]">
+        <div class="bg-white p-3 md:p-6 rounded-2xl shadow-lg text-center h-full">
+          <video class="w-full aspect-[9/16] object-cover rounded-xl mb-4 bg-gray-100"
+            autoplay muted loop playsinline
+            onclick="openVideo('img/applemango.mp4')">
+            <source src="img/applemango.mp4" type="video/mp4">
+          </video>
+          <h3 class="text-xl md:text-2xl font-anime text-sakura">Apple Mango</h3>
+        </div>
+      </div>
+
+      <div class="snap-center flex-shrink-0 w-[80%] sm:w-[45%] md:w-[30%] lg:w-[22%]">
+        <div class="bg-white p-3 md:p-6 rounded-2xl shadow-lg text-center h-full">
+          <video class="w-full aspect-[9/16] object-cover rounded-xl mb-4 bg-gray-100"
+            autoplay muted loop playsinline
+            onclick="openVideo('img/actionsong.mp4')">
+            <source src="img/actionsong.mp4" type="video/mp4">
+          </video>
+          <h3 class="text-xl md:text-2xl font-anime text-sakura">Action Song</h3>
+        </div>
+      </div>
+
+      <div class="snap-center flex-shrink-0 w-[80%] sm:w-[45%] md:w-[30%] lg:w-[22%]">
+        <div class="bg-white p-3 md:p-6 rounded-2xl shadow-lg text-center h-full">
+          <video class="w-full aspect-[9/16] object-cover rounded-xl mb-4 bg-gray-100"
+            autoplay muted loop playsinline
+            onclick="openVideo('img/niskaram.mp4')">
+            <source src="img/niskaram.mp4" type="video/mp4">
+          </video>
+          <h3 class="text-xl md:text-2xl font-anime text-sakura">Niskaram</h3>
+        </div>
+      </div>
+
+      <div class="snap-center flex-shrink-0 w-[80%] sm:w-[45%] md:w-[30%] lg:w-[22%]">
+        <div class="bg-white p-3 md:p-6 rounded-2xl shadow-lg text-center h-full">
+          <video class="w-full aspect-[9/16] object-cover rounded-xl mb-4 bg-gray-100"
+            autoplay muted loop playsinline
+            onclick="openVideo('img/singing.mp4')">
+            <source src="img/singing.mp4" type="video/mp4">
+          </video>
+          <h3 class="text-xl md:text-2xl font-anime text-sakura">Singing</h3>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <section class="my-16 md:my-24">
+  <h2 class="text-4xl md:text-5xl font-anime text-center mb-12" data-aos="fade-up">
+    Memories Captured in Time
+  </h2>
+  <p class="text-center text-lg -mt-8 mb-12">Fragments of the Past 🌸</p>
+
+  <div id="lightgallery" class="grid grid-cols-2 md:grid-cols-4 gap-4">
+    <a href="img/1.png" data-aos="zoom-in" class="block w-full h-48 md:h-64">
+      <img src="img/1.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 1">
+    </a>
+    <a href="img/2.png" data-aos="zoom-in" data-aos-delay="100" class="block w-full h-48 md:h-64">
+      <img src="img/2.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 2">
+    </a>
+    <a href="img/3.png" data-aos="zoom-in" data-aos-delay="200" class="block w-full h-48 md:h-64">
+      <img src="img/3.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 3">
+    </a>
+    <a href="img/4.png" data-aos="zoom-in" data-aos-delay="300" class="block w-full h-48 md:h-64">
+      <img src="img/4.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 4">
+    </a>
+    <a href="img/5.png" data-aos="zoom-in" data-aos-delay="400" class="block w-full h-48 md:h-64">
+      <img src="img/5.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 5">
+    </a>
+    <a href="img/6.png" data-aos="zoom-in" data-aos-delay="500" class="block w-full h-48 md:h-64">
+      <img src="img/6.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 6">
+    </a>
+    <a href="img/7.png" data-aos="zoom-in" data-aos-delay="600" class="block w-full h-48 md:h-64">
+      <img src="img/7.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 7">
+    </a>
+    <a href="img/8.png" data-aos="zoom-in" data-aos-delay="700" class="block w-full h-48 md:h-64">
+      <img src="img/8.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 8">
+    </a>
+    <a href="img/9.png" data-aos="zoom-in" data-aos-delay="800" class="block w-full h-48 md:h-64">
+      <img src="img/9.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 9">
+    </a>
+    <a href="img/10.png" data-aos="zoom-in" data-aos-delay="900" class="block w-full h-48 md:h-64">
+      <img src="img/10.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 10">
+    </a>
+    <a href="img/11.png" data-aos="zoom-in" data-aos-delay="1000" class="block w-full h-48 md:h-64">
+      <img src="img/11.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 11">
+    </a>
+    <a href="img/12.png" data-aos="zoom-in" data-aos-delay="1100" class="block w-full h-48 md:h-64">
+      <img src="img/12.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 12">
+    </a>
+    <a href="img/13.png" data-aos="zoom-in" data-aos-delay="1100" class="block w-full h-48 md:h-64">
+      <img src="img/13.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 13">
+    </a>
+    <a href="img/14.png" data-aos="zoom-in" class="block w-full h-48 md:h-64">
+      <img src="img/14.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 14">
+    </a>
+    <a href="img/15.png" data-aos="zoom-in" data-aos-delay="100" class="block w-full h-48 md:h-64">
+      <img src="img/15.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 15">
+    </a>
+    <a href="img/16.png" data-aos="zoom-in" data-aos-delay="200" class="block w-full h-48 md:h-64">
+      <img src="img/16.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 16">
+    </a>
+    <a href="img/17.png" data-aos="zoom-in" data-aos-delay="300" class="block w-full h-48 md:h-64">
+      <img src="img/17.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 17">
+    </a>
+    <a href="img/18.png" data-aos="zoom-in" data-aos-delay="400" class="block w-full h-48 md:h-64">
+      <img src="img/18.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 18">
+    </a>
+    <a href="img/19.png" data-aos="zoom-in" data-aos-delay="500" class="block w-full h-48 md:h-64">
+      <img src="img/19.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 19">
+    </a>
+    <a href="img/20.png" data-aos="zoom-in" data-aos-delay="600" class="block w-full h-48 md:h-64">
+      <img src="img/20.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 20">
+    </a>
+    <a href="img/21.png" data-aos="zoom-in" data-aos-delay="700" class="block w-full h-48 md:h-64">
+      <img src="img/21.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 21">
+    </a>
+    <a href="img/22.png" data-aos="zoom-in" data-aos-delay="800" class="block w-full h-48 md:h-64">
+      <img src="img/22.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 22">
+    </a>
+    <a href="img/23.png" data-aos="zoom-in" data-aos-delay="900" class="block w-full h-48 md:h-64">
+      <img src="img/23.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 23">
+    </a>
+    <a href="img/24.png" data-aos="zoom-in" data-aos-delay="1000" class="block w-full h-48 md:h-64">
+      <img src="img/24.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 24">
+    </a>
+    <a href="img/25.png" data-aos="zoom-in" data-aos-delay="1100" class="block w-full h-48 md:h-64">
+      <img src="img/25.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 25">
+    </a>
+    <a href="img/26.png" data-aos="zoom-in" data-aos-delay="1200" class="block w-full h-48 md:h-64">
+      <img src="img/26.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 26">
+    </a>
+    <a href="img/27.png" data-aos="zoom-in" data-aos-delay="1300" class="block w-full h-48 md:h-64">
+      <img src="img/27.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 27">
+    </a>
+    <a href="img/28.png" data-aos="zoom-in" data-aos-delay="1400" class="block w-full h-48 md:h-64">
+      <img src="img/28.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 28">
+    </a>
+    <a href="img/29.png" data-aos="zoom-in" data-aos-delay="1500" class="block w-full h-48 md:h-64">
+      <img src="img/29.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 29">
+    </a>
+    <a href="img/30.png" data-aos="zoom-in" data-aos-delay="1600" class="block w-full h-48 md:h-64">
+      <img src="img/30.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 30">
+    </a>
+    <a href="img/31.png" data-aos="zoom-in" data-aos-delay="1700" class="block w-full h-48 md:h-64">
+      <img src="img/31.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 31">
+    </a>
+    <a href="img/32.png" data-aos="zoom-in" data-aos-delay="1800" class="block w-full h-48 md:h-64">
+      <img src="img/32.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 32">
+    </a>
+    <a href="img/33.png" data-aos="zoom-in" data-aos-delay="1900" class="block w-full h-48 md:h-64">
+      <img src="img/33.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 33">
+    </a>
+    <a href="img/34.png" data-aos="zoom-in" data-aos-delay="2000" class="block w-full h-48 md:h-64">
+      <img src="img/34.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 34">
+    </a>
+    <a href="img/35.png" data-aos="zoom-in" data-aos-delay="2100" class="block w-full h-48 md:h-64">
+      <img src="img/35.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 35">
+    </a>
+    <a href="img/36.png" data-aos="zoom-in" data-aos-delay="2200" class="block w-full h-48 md:h-64">
+      <img src="img/36.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 36">
+    </a>
+    <a href="img/37.png" data-aos="zoom-in" data-aos-delay="2300" class="block w-full h-48 md:h-64">
+      <img src="img/37.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 37">
+    </a>
+    <a href="img/38.png" data-aos="zoom-in" data-aos-delay="2400" class="block w-full h-48 md:h-64">
+      <img src="img/38.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 38">
+    </a>
+    <a href="img/39.png" data-aos="zoom-in" data-aos-delay="2500" class="block w-full h-48 md:h-64">
+      <img src="img/39.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 39">
+    </a>
+    <a href="img/40.png" data-aos="zoom-in" data-aos-delay="2600" class="block w-full h-48 md:h-64">
+      <img src="img/40.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 40">
+    </a>
+    <a href="img/41.png" data-aos="zoom-in" data-aos-delay="2700" class="block w-full h-48 md:h-64">
+      <img src="img/41.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 41">
+    </a>
+    <a href="img/42.png" data-aos="zoom-in" data-aos-delay="2800" class="block w-full h-48 md:h-64">
+      <img src="img/42.png" loading="lazy" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 42">
+    </a>
+  </div>
+</section>
+
+    <!-- Section 6: Finale -->
+    <section class="my-16 md:my-24" data-aos="fade-up">
+        <h2 class="text-4xl md:text-5xl font-anime text-center mb-4">Happy Birthday ALHENA</h2>
+        <div class="max-w-4xl mx-auto rounded-lg shadow-2xl overflow-hidden bg-navy">
+    </section>
+    <!-- 🎁 Gift Box Section -->
+<section class="my-24 flex justify-center items-center flex-col" data-aos="zoom-in">
+  
+  <h2 class="text-3xl font-anime mb-8">A Final Surprise For You 🎁</h2>
+
+  <!-- Gift Box -->
+  <div id="gift-box" class="gift-box cursor-pointer">
+    <div class="lid"></div>
+    <div class="box"></div>
+  </div>
+
+  <!-- Hidden Content -->
+  <div id="gift-content" class="hidden text-center mt-8">
+    <p class="text-xl mb-4">Your gift is on the way ❤️</p>
+    
+    <button id="track-gift" class="bg-pink-500 hover:bg-pink-600 text-white px-6 py-3 rounded-lg shadow-lg transition">
+      Track Your Gift 🚚
+    </button>
+  </div>
+
+</section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-navy text-white p-8 text-center">
+  <p>Enjoy your day to the fullest.</p>
+  <p class="text-sm opacity-70 mt-2">Hope you liked it...</p>
+</footer>
+
+<!-- These scripts are for the animations and photo gallery -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/lightgallery.min.js"></script>
+
+<!-- Link to your new external JavaScript file -->
+<script src="script.js"></script>
+<!-- 🎬 Video Modal -->
+<div id="videoModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center z-50">
+
+  <!-- Close Button -->
+  <button id="closeModal" class="absolute top-5 right-5 text-white text-3xl">✖</button>
+
+  <!-- Video -->
+  <video id="modalVideo"
+  class="max-h-[90vh] max-w-[95vw] object-contain rounded-lg shadow-lg"
+  controls>
+  <source id="modalSource" src="" type="video/mp4">
+</video>
+</div>
+
+
+<!-- 🚚 Timeline Modal -->
+<div id="timelineModal"
+  class="fixed inset-0 bg-black/80 hidden items-center justify-center z-[60]">
+
+  <div class="bg-white w-[90%] max-w-md p-6 rounded-lg relative">
+
+    <!-- Close -->
+    <button id="closeTimeline"
+      class="absolute top-3 right-3 text-xl">✖</button>
+
+    <h2 class="text-xl font-bold mb-6 text-center">Gift Delivery 🚚</h2>
+
+    <div id="timelineContainer" class="p-4">
+
+      <div class="relative flex justify-between items-center mb-6">
+
+        <!-- Background line -->
+        <div class="absolute top-1/2 left-0 w-full h-1 bg-gray-300"></div>
+
+        <!-- Progress line -->
+        <div id="progressBar"
+          class="absolute top-1/2 left-0 h-1 bg-green-500 transition-all duration-500"
+          style="width:0%">
+        </div>
+
+        <!-- Dots -->
+        <div id="steps"
+          class="flex justify-between w-full relative z-10">
+        </div>
+
+      </div>
+
+      <!-- Status -->
+      <p id="currentStatus"
+        class="text-center text-lg font-semibold">
+      </p>
+
+    </div>
+
+  </div>
+</body>
+</html>
